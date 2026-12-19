@@ -1,3 +1,3 @@
 # Git practice
 
-My first Git repository.
+My first Git repository. И еще много чего, но непонятно зачем
